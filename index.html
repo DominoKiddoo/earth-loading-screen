@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>earth loading screen...</title>
+    <link rel="icon" href="assets/earth.gif" type="image/gif">
+    <link rel="stylesheet" href="style.css">
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="http://earthisloading.dominokiddoo.com/" />
+    <meta property="og:title" content="earth loading screen" />
+    <meta property="og:description" content="a loading screen for our green and blue planet we call &quot;earth&quot;" />
+    <meta property="og:image" content="http://earthisloading.dominokiddoo.com/assets/ogimage.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="earth loading screen" />
+    <meta name="twitter:description" content="a loading screen for our green and blue planet we call &quot;earth&quot;" />
+    <meta name="twitter:image" content="http://earthisloading.dominokiddoo.com/assets/ogimage.png" />
+
+        
+</head>
+
+<body>
+    <audio id="bgm" autoplay loop preload="metadata">
+        <source src="assets/music.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <div class="centered">
+        <div class="image-box" id="boxwow">
+            <img src="assets/hi.gif" id="image">
+            <span class="caption" id="desc">hi there internet user! to listen to the music, you have to click!</span>
+        </div>
+    </div>
+
+    <div class="loading-container">
+    <img src="assets/earth.gif" width="100" height="100" alt="Loading globe">
+    <p class="loadingtext" style="font-size: 70px; margin: 0;">Loading</p>
+    </div>
+
+    <div class="bottom-left-box">
+        <progress id="progress" value="75" max="100">40%</progress>
+        <p class="loadingtext" style="font-size: 45px; margin: 0;">Estimated time: 3 months, 4 days</p>
+    </div>
+    
+    <div class="bottom-right-box">
+        <button onclick="window.location.href='/about'">ⓘ</button>
+    </div>
+    
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>

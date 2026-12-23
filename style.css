@@ -1,0 +1,132 @@
+body {
+    min-height: 100dvh; 
+    margin: 0;
+    animation: jitter 0.25s infinite alternate ease-in-out;
+    filter: blur(1px); 
+    overflow-x: hidden;
+    will-change: transform, filter;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    caret-color: transparent;
+
+}
+
+@font-face {
+  font-family: "helveticaroundedbold";
+  src: url("assets/Helvetica\ Rounded\ Bold.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@keyframes jitter {
+    0%   { transform: translate(0px, 0px); }
+    25%  { transform: translate(0.4px, -0.3px); }
+    50%  { transform: translate(-0.3px, 0.4px); }
+    75%  { transform: translate(0.3px, 0.2px); }
+    100% { transform: translate(-0.4px, -0.2px); }
+}
+
+.loadingtext {
+    font-family: "helveticaroundedbold", sans-serif;
+}
+.centered {
+    position: fixed;
+    inset: 0;
+    height: 100dvh;
+    display: grid;
+    place-items: center;
+    pointer-events: none;
+}
+
+.image-box {
+  box-sizing: border-box;
+  width: 600px;
+  background-color: whitesmoke;
+  outline: 1px solid lightgrey;
+  padding: 5px 5px 0 5px; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.image-box img {
+  width: 100%;
+  max-width: 100%;
+  height: 450px;
+  display: block;
+  object-fit: fill; 
+}
+
+
+.image-box .caption {
+    width: 100%;
+    min-height: 35px;
+    padding: 6px 12px;
+
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+    font-size: 16px;
+    color: #333;
+}
+
+.loading-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+
+progress {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    border: 5px solid #000000; 
+
+    border-radius: 2px;
+    padding: 5px;
+    width: 600px;
+    height: 70px;
+    background-color: #ffffff;
+}
+
+progress::-webkit-progress-bar {
+    background-color: #ffffff;
+    border-radius: 2px;
+}
+
+progress::-webkit-progress-value {
+    background-color: #B0B3B2;
+    border-radius: 2px;
+}
+
+progress::-moz-progress-bar {
+    background-color: #B0B3B2;
+    border-radius: 2px;
+}
+
+.bottom-left-box {
+  position: fixed;
+  bottom: 20px; 
+  left: 20px;
+  z-index: 1000;
+  display: flex;
+  gap: 20px;
+}
+
+
+.bottom-right-box {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  display: flex;
+  gap: 20px;
+}
